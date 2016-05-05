@@ -1,5 +1,3 @@
-## Update to Laravel Version 5.3
-
 The Laravel Framework doesn't follow semantic versioning. Most probably version `5.3` will bring breaking changes. So any service provider based on the framework must also follow this convention, since this new version has not been released yet, some of these things will likely change.
 
 #### Update composer dependencies.
